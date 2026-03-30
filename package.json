@@ -1,0 +1,42 @@
+{
+  "name": "python-link",
+  "version": "1.90.0",
+  "description": "Python no frontend usando só a tag <link>",
+  "main": "pylink/runtime/pylink-runtime.js",
+  "types": "pylink/runtime/pylink-runtime.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo \"No build step required\" && exit 0",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "python",
+    "web",
+    "framework",
+    "front-end",
+    "back-end",
+    "pyodide",
+    "webassembly",
+    "pylink"
+  ],
+  "author": "PyLink Team <team@pylink.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": "https://github.com/pylink/pylink/issues"
+  },
+  "homepage": "https://pylink.dev",
+  "files": [
+    "pylink/runtime/",
+    "README.md"
+  ],
+  "peerDependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "type": "module"
+}
